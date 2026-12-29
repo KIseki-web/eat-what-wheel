@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220" width="240" height="220">
+  <defs>
+    <filter id="sketchWin" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="19" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.1" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+
+  <rect width="240" height="220" fill="#FFFFFF"/>
+
+  <g filter="url(#sketchWin)" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Soft meadow ground shadow -->
+    <ellipse cx="118" cy="190" rx="84" ry="15" fill="#E6F4DC"/>
+    <ellipse cx="118" cy="188" rx="56" ry="9" fill="#D8ECCA"/>
+
+    <!-- Gentle hand-drawn celebration sparkles, hearts & ♪ -->
+    <path d="M36 52 L39 59 L46 62 L39 65 L36 72 L33 65 L26 62 L33 59 Z" fill="#FFF0A8" stroke="#5A4D47" stroke-width="1.8"/>
+    <path d="M202 46 L204.5 52 L210.5 54.5 L204.5 57 L202 63 L199.5 57 L193.5 54.5 L199.5 52 Z" fill="#C4E6FF" stroke="#5A4D47" stroke-width="1.8"/>
+    <path d="M62 32 C62 27.5, 56 25, 52.5 29.5 C49 25, 43 27.5, 43 32 C43 38, 52.5 43, 52.5 43 C52.5 43, 62 38, 62 32 Z" fill="#FFC4D6" stroke="#5A4D47" stroke-width="1.7"/>
+    <text x="172" y="38" font-family="sans-serif" font-size="18" fill="#E598B0">♪</text>
+    <text x="26" y="128" font-family="sans-serif" font-size="14" fill="#9BC4E5">✦</text>
+    <circle cx="212" cy="126" r="4" fill="#FFE89E"/>
+
+    <!-- === Joyful Cream Pear-Mochi Puff === -->
+    <!-- Little jumping stubby legs -->
+    <path d="M90 176 C88 188, 100 189, 102 176" fill="#FFFDF9" stroke="#4B403B" stroke-width="3.1"/>
+    <path d="M126 176 C128 188, 140 189, 138 176" fill="#FFFDF9" stroke="#4B403B" stroke-width="3.1"/>
+
+    <!-- Raised happy stubby paw -->
+    <path d="M62 126 C40 112, 46 92, 66 108" fill="#FFFDF9" stroke="#4B403B" stroke-width="3.1"/>
+
+    <!-- Tiny nubby ears -->
+    <path d="M76 62 C70 42, 88 40, 94 56" fill="#FFFDF9" stroke="#4B403B" stroke-width="3.1"/>
+    <path d="M134 56 C140 40, 158 42, 152 62" fill="#FFFDF9" stroke="#4B403B" stroke-width="3.1"/>
+
+    <!-- Daisy hairpin -->
+    <g transform="translate(144, 52)">
+      <circle cx="0" cy="-4.5" r="3" fill="#FFFDF8" stroke="#4B403B" stroke-width="1.4"/>
+      <circle cx="4.3" cy="-1.2" r="3" fill="#FFFDF8" stroke="#4B403B" stroke-width="1.4"/>
+      <circle cx="2.7" cy="3.8" r="3" fill="#FFFDF8" stroke="#4B403B" stroke-width="1.4"/>
+      <circle cx="-2.7" cy="3.8" r="3" fill="#FFFDF8" stroke="#4B403B" stroke-width="1.4"/>
+      <circle cx="-4.3" cy="-1.2" r="3" fill="#FFFDF8" stroke="#4B403B" stroke-width="1.4"/>
+      <circle cx="0" cy="0" r="2.6" fill="#FFE680"/>
+    </g>
+
+    <!-- Soft pear-shaped body -->
+    <path d="M60 128 C55 82, 76 52, 114 52 C152 52, 173 82, 168 128 C164 164, 146 178, 114 178 C82 178, 64 164, 60 128 Z" fill="#FFFDF9" stroke="#4B403B" stroke-width="3.2"/>
+
+    <!-- Soft crayon diagonal blush /// -->
+    <path d="M74 108 L71 116 M80 109 L77 116.5 M86 109.5 L83.5 116" stroke="#FF9CB7" stroke-width="2.6"/>
+    <path d="M142 109.5 L139.5 116 M148 109 L145 116.5 M154 108 L151 116" stroke="#FF9CB7" stroke-width="2.6"/>
+
+    <!-- Happy curved smiling eyes (yuru-kawa calm-joy arc) -->
+    <path d="M88 100 C92 92, 100 92, 103 100" fill="none" stroke="#3F3430" stroke-width="3.2"/>
+    <path d="M124 100 C127 92, 135 92, 139 100" fill="none" stroke="#3F3430" stroke-width="3.2"/>
+
+    <!-- Cute joyful wide w-smile -->
+    <path d="M107 107 C109 111, 112.5 111, 114 107 C115.5 111, 119 111, 121 107" fill="none" stroke="#4B403B" stroke-width="2.7"/>
+    <path d="M109.5 110 C110 119, 118 119, 118.5 110 Z" fill="#FFA6BE" stroke="#4B403B" stroke-width="1.8"/>
+
+    <!-- Fluffy rice bowl held happily on right -->
+    <g transform="translate(132, 128)">
+      <!-- Little rising heart steam -->
+      <path d="M52 -20 C52 -24.5, 47 -26.5, 44 -22.5 C41 -26.5, 36 -24.5, 36 -20 C36 -15, 44 -10.5, 44 -10.5 C44 -10.5, 52 -15, 52 -20 Z" fill="#FFC0D2" stroke="#4B403B" stroke-width="1.7"/>
+      <path d="M22 -5 C20 -10, 22 -14, 20 -18" fill="none" stroke="#D9C5BA" stroke-width="2"/>
+      <!-- Soft rice mound -->
+      <path d="M8 16 C9 2, 19 -1, 29 -1 C39 -1, 49 2, 50 16 Z" fill="#FFFDF9" stroke="#4B403B" stroke-width="2.8"/>
+      <!-- Simple pastel ceramic bowl -->
+      <path d="M4 16 L54 16 C54 32, 45 43, 29 43 C13 43, 4 32, 4 16 Z" fill="#DCF0FF" stroke="#4B403B" stroke-width="2.9"/>
+      <path d="M12 27 L46 27" stroke="#FFFFFF" stroke-width="2.6" opacity="0.85"/>
+      <rect x="21" y="42" width="16" height="5" rx="2.5" fill="#C4E3FB" stroke="#4B403B" stroke-width="2.3"/>
+    </g>
+
+    <!-- Cute tiny paws holding bowl -->
+    <ellipse cx="136" cy="154" rx="8" ry="6.5" transform="rotate(-10 136 154)" fill="#FFFDF9" stroke="#4B403B" stroke-width="2.8"/>
+    <ellipse cx="184" cy="152" rx="8.5" ry="6.8" transform="rotate(14 184 152)" fill="#FFFDF9" stroke="#4B403B" stroke-width="2.8"/>
+  </g>
+</svg>
